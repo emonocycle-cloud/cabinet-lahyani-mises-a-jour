@@ -1,0 +1,15 @@
+{
+ "version": "5.2.3",
+ "date": "2026-12-26T10:48:25.677Z",
+ "notes": "• Sans rendez-vous : boutons rapides SRP et STOP\n• Agenda : barre « Rechercher un patient » (résultats par ordre alphabétique, prochains et derniers rendez-vous)\n• Le champ de recherche ne se bloque plus\n• Mises à jour en ligne activées",
+ "setup": {
+  "url": "https://raw.githubusercontent.com/emonocycle-cloud/cabinet-lahyani-mises-a-jour/main/v5.2.3/Cabinet-Dr-Lahyani-Setup-5.2.3.exe",
+  "sha256": "b468ff140ff6ee50d074f3e10ac8374a1b4637fc42ebec3ee54fccaf669a4ae9",
+  "size": 86652844
+ },
+ "portable": {
+  "url": "https://raw.githubusercontent.com/emonocycle-cloud/cabinet-lahyani-mises-a-jour/main/v5.2.3/Cabinet-Dr-Lahyani-Portable-5.2.3.exe",
+  "sha256": "35f48d80b1821b8ef3745e307596ca9f024740759d3eaabfe0a8b76310859081",
+  "size": 77123310
+ }
+}
