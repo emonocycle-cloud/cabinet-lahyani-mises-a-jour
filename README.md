@@ -5,4 +5,4 @@ Mises à jour de l'application **Cabinet Dr Lahyani** (programmes d'installation
 - `latest.json` : décrit la dernière version (lu automatiquement par l'application).
 - `v<version>/` : programme d'installation et version portable de chaque version.
 
-Dernière version : **5.2.3**
+Dernière version : **5.2.4**
